@@ -1,14 +1,13 @@
-# student-management-system
-Python-based Student Management System using file handling
-# Student Management System
+# Student Management System (Python)
 
-A simple Python-based Student Management System using file handling.
+This is a simple Student Management System built using Python and file handling.
+It allows users to manage student records using a menu-driven program.
 
 ## Features
 - Add student details
-- View all students
+- View all student records
 - Search student by roll number
-- Data stored using text files
+- Stores data in a text file
 
 ## Technologies Used
 - Python
@@ -16,6 +15,11 @@ A simple Python-based Student Management System using file handling.
 - Basic Data Structures
 
 ## How to Run
-1. Clone the repository
-2. Run `student_management.py`
-3. Follow the menu options
+1. Download or clone the repository
+2. Run the file using:
+   python student_management.py
+3. Follow the on-screen menu options
+
+## Author
+Jahnavi
+
